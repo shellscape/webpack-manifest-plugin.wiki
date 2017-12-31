@@ -1,0 +1,14 @@
+Welcome to the webpack-manifest-plugin wiki!.line-number::beforeuser agent stylesheet
+display:
+inline
+;
+height:
+auto
+;
+width:
+auto
+;
+Rendered Fonts
+Arial—Local file(1 glyph)ASSET_PARSING_BUILDER_TOOLBAR_TOUR:{0:{alignment:"left",buttonText:h._("Next"),content:h._("A Canvas is made up of components. Your Canvas includes a header, the images you selected and a space for text. You can add more components or drag and drop to reorder them."),isFinalStep:"false",position:"below",title:h._("Your Components")},1:{alignment:"right",buttonText:h._("Next"),content:h._("You can preview your Canvas as you're building it, but it may look different from what people will see on their mobile device. Before you finish, send a mobile preview to yourself."),isFinalStep:"false",position:"below",title:h._("Preview on Mobile")},2:{alignment:"right",buttonText:h._("Done"),content:h._("When you're done editing your Canvas, click finish to attach it to your ad. You'll still be able to review your ad before placing an order."),isFinalStep:"true",position:"below",title:h._("Finish")}},ASSET_PARSING_BUILDER_TOOLBAR_TOUR_MAX_STEPS:3,ASSET_PARSING_FINISHED_ADS_BLUE_TIP:{content:h._("It will open instantly from your ad. Click to preview or make edits."),position:"right",title:h._("You Created a Canvas")}}}),null);
+__d("adsCanvasCloseUnsavedCanvasDialogSelector",["RichMediaEditorStore","adsCanvasCurrentDocumentSelector","adsCreateSelector"],(function a(b,c,d,e,f,g){"use strict";var h=c("adsCreateSelector")([c("adsCanvasCurrentDocumentSelector"),c("RichMediaEditorStore").getShowCloseUnsavedCanvasDialog],function(i,j){if(!i.hasValue())return{isReady:false};var k=i.getValueEnforcing();return{canvasID:k.id,elementIDs:k.elements.map(function(l){return l.id}),isReady:true,showDialog:j}},f.id+".selector");f.exports=h}),null);
+
